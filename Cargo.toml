@@ -13,7 +13,7 @@
 edition = "2024"
 rust-version = "1.100"
 name = "utopia-async"
-version = "0.1.0"
+version = "0.1.1"
 build = false
 publish = true
 autolib = false
@@ -27,7 +27,7 @@ license = "BSD-3-Clause"
 repository = "https://github.com/utopia-rs/async"
 
 [package.metadata.utopia]
-category = "platform"
+category = "runtime"
 
 [features]
 default = ["tokio"]
